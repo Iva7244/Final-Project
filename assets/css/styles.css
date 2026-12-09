@@ -13,16 +13,15 @@ h1 {
 
 h2 {
   font-family: "IBM Plex Serif", serif;
-  margin-left: 150px;
+  margin: 150px;
 }
 
 h3 {
   font-family: "IBM Plex Serif", serif;
-  margin-left: 150 px;
+  margin: 150px;
 }
 
 p {
   font-family: "IBM Plex Serif", serif;
-  margin-left: 200px;
-  margin: right 200px;
+  margin: 150px;
 }
