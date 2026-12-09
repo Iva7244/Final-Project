@@ -8,20 +8,23 @@ h1 {
   font-family: "IBM Plex Serif", serif;
   font-weight: 700;
   font-style: normal;
-  margin: 200,200,100,100;
+  margin: 200,200,400,100;
 }
 
 h2 {
   font-family: "IBM Plex Serif", serif;
   margin-left: 200px;
+  margin-right: 200px;
 }
 
 h3 {
   font-family: "IBM Plex Serif", serif;
   margin-left: 200px;
+  margin-right: 200px;
 }
 
 p {
   font-family: "IBM Plex Serif", serif;
   margin-left: 200px;
+  margin: right 200px;
 }
