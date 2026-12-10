@@ -8,6 +8,7 @@ h1 {
   font-family: "IBM Plex Serif", serif;
   font-weight: 700;
   font-style: normal;
+  font-size: 60px;
   margin: 50px;
 }
 
@@ -29,4 +30,15 @@ p {
 img {
   margin-left: 50px;
   border-radius: 20px;
+}
+
+.question {
+  font-family: "IBM Plex Serif", serif;
+  margin: 50px;
+}
+
+h6 {
+  font-family: "IBM Plex Serif, serif;
+  font-weight: 100;
+  margin: 50px;
 }
