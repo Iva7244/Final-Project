@@ -49,6 +49,18 @@ h6 {
   text-align: center;
 }
 
+.index p {
+  text-align: center;
+}
+
+.index h2 {
+  text-align: center;
+}
+
+.index h3 {
+  text-align: center;
+}
+
 .food { 
   margin-left: 275px;
 }
