@@ -53,47 +53,8 @@ h6 {
   margin-left: 275px;
 }
 
-.dropdown {
-  min-width: 15em;
-  position: relative;
-  margin: 2em;
-}
-
-.select {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-}
-
-.caret {
-  width: 0;
-  height: 0:
-  border-left: 5px solid transparent;
-  border-right: 5px solid transparent;
-  border-top: 6px solid #000000;
-  transition: 0.3s;
-}
-
-.menu {
-  list-style: none;
-  padding: 0.2em 0.5em;
-  background: #bfddcb;
-  box-shadow: 0 0.5em 1em rgba(0, 0,0, 0.2);
-  position: absolute;
-  top: 1em;
-  opacity: 0;
-  display: none;
-  transition: 0.2s;
-  z-index: 1;
-}
-
-.menu li {
-  padding: 0.7em 0.5em;
-  margin: 0.3em 0;
-  border-radius: 0.5em;
-}
-
-.menu-open {
-  display: blocks;
-  opacity: 1;
+li {
+  font-family: "IBM Plex Serif, serif;
+  margin: 50px;
+  font-size: 20px;
 }
